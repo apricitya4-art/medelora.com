@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://medelora.com/sitemap.xml
